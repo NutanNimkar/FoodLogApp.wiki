@@ -4,7 +4,19 @@ The** FoodLogApp/kCal App** is a web app, which allows the user to add Food and 
 
 This application was built with the help of a web framework called **Flask**, flask provides you with tools, libraries and technologies that allow you to build a web application. It is a framework which does not have any database, hence there was a database used in this project called **SQL Alchemy**,it is a library that facilitates the communication between Python programs and databases. Flask is primarily based on python 3, therefore the project was created using python 3. Python is a easy, it is a reliable languages with more productivity than its family members C++ and Java. 
 
-This file has 4 main components that come together to create the application. The main file which the application **app.py** which can be found the repository folder, this file initializes all the objects and methods which are needed to process the requests from the web app. Then comes the note.db file which is the data produced using SQL Alchemy this stores all the data which is processed by the app.py file found in the repository folder. Then are the html files which are used on the web app to create a UI which collects data in the form of a website, data is entered on this web page is sent to app.py and then displayed once processed. These files can be found under **templates** folder. The **static** folder contains the CSS file which produces the flair for these web pages. 
+This file has 4 main components that come together to create the application. The main file which the application **app.py** which can be found the repository folder, this file initializes all the objects and methods which are needed to process the requests from the web app. Then comes the note.db file which is the data produced using SQL Alchemy this stores all the data which is processed by the app.py file found in the repository folder. Then are the html files which are used on the web app to create a UI which collects data in the form of a website, data is entered on this web page is sent to app.py and then displayed once processed. These files can be found under **templates** folder. The **static** folder contains the CSS file which produces the flair for these web pages. There is a class diagram included in the repository, it is an .svg file.
+
+**Some pointers to the developers working on this project.**
+
+-If creating a new html page use the base html structure to create the new html, this reuses the code and saves time and memory.
+
+-Working on adding new features, refer to the existing methods to get a idea of how the database works and how flask connects with it.
+
+-Understand how the database works if working with it.
+
+**Future for the app**
+
+A login page with a user id and password, which will protect data and make it specialized for users.
 
 **There are tests that can be run manually on the web app**
 
@@ -61,4 +73,3 @@ This process should redirect you to the home page with the changes made to the s
 * Displays the changes made
 * Food: Fruit
 * Fats: 10
-
