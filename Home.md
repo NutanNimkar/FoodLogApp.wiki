@@ -7,41 +7,41 @@ This application was built with the help of a web framework called **Flask**, fl
 This file has 4 main components that come together to create the application. The main file which the application **app.py** which can be found the repository folder, this file initializes all the objects and methods which are needed to process the requests from the web app. Then comes the note.db file which is the data produced using SQL Alchemy this stores all the data which is processed by the app.py file found in the repository folder. Then are the html files which are used on the web app to create a UI which collects data in the form of a website, data is entered on this web page is sent to app.py and then displayed once processed. These files can be found under **templates** folder. The **static** folder contains the CSS file which produces the flair for these web pages. 
 
 **There are tests that can be run manually on the web app**
-Test 1:
--Using the given input boxes enter a Food Item and with its given nutrients.
-Eg. 
-Food: Pizza
-Carbohydrates: 400
-Proteins: 75
-Fats: 100
-and then click on **Add Items**.
-Expected Output:
-App responds with a display of what you have entered, with the Total Calories consumed during that meal.
+* Test 1:
+* -Using the given input boxes enter a Food Item and with its given nutrients.
+* Eg. 
+* Food: Pizza
+* Carbohydrates: 400
+* Proteins: 75
+* Fats: 100
+* and then click on **Add Items**.
+* Expected Output:
+* App responds with a display of what you have entered, with the Total Calories consumed during that meal.
 
-Test 2:
- Using the features of the app, the function **Delete** can be used to eliminate an entry made
--Click on the delete button given under the features tab.
-Expected Output:
-The display with information entered before will be deleted, and will no longer be displayed.
+* Test 2:
+*  Using the features of the app, the function **Delete** can be used to eliminate an entry made
+* -Click on the delete button given under the features tab.
+* Expected Output:
+* The display with information entered before will be deleted, and will no longer be displayed.
 
-Test 3:
- Using the features of the app, the function **Update** can be used to change the information of an entry made
--Using the instructions from Test 1 add an food item on the app.
--Once added, Click on the Update button.
--This redirects you to a different page where the current values of the specific inputs are shown.
-Eg.
-Food: Burger
-Fats: 50
--Using the input space you can enter a different value for everything
-Eg.
-Food: Fruit(entered)
-Fats: 10(entered)
--Once,changed Click on the button labeled Update.
-Expected Output:
-This process should redirect you to the home page with the changes made to the specific entry. If changes made to the nutrients it also changes the calories consumed.
-Eg.
-Displays the changes made
-Food: Fruit
-Fats: 10
+* Test 3:
+*  Using the features of the app, the function **Update** can be used to change the information of an entry made
+* -Using the instructions from Test 1 add an food item on the app.
+* -Once added, Click on the Update button.
+* -This redirects you to a different page where the current values of the specific inputs are shown.
+* Eg.
+* Food: Burger
+* Fats: 50
+* -Using the input space you can enter a different value for everything
+* Eg.
+* Food: Fruit(entered)
+* Fats: 10(entered)
+* -Once,changed Click on the button labeled Update.
+* Expected Output:
+* This process should redirect you to the home page with the changes made to the specific entry. If changes made to the nutrients it also changes the calories consumed.
+* Eg.
+* Displays the changes made
+* Food: Fruit
+* Fats: 10
 
 
