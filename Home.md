@@ -14,7 +14,7 @@ User Stories
 
 3)As a user the update function helps me correct myself if I have input a wrong entry.
 
-4) The delete function is useful to delete entries that are old and not accurate.
+4)The delete function is useful to delete entries that are old and not accurate.
 
 **Some pointers to the developers working on this project.**
 
