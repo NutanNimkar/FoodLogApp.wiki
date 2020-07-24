@@ -1,6 +1,6 @@
 Welcome to the FoodLogApp wiki!
 
-The** FoodLogApp/kCal App** is a web app, which allows the user to add Food and the nutrients the food item follows. In this app you can add multiple food items which are saved and registered in a Database. You have features like updating the entry in database and also a way to delete entries in the database. 
+The **FoodLogApp/kCal App** is a web app, which allows the user to add Food and the nutrients the food item follows. In this app you can add multiple food items which are saved and registered in a Database. You have features like updating the entry in database and also a way to delete entries in the database. 
 
 This application was built with the help of a web framework called **Flask**, flask provides you with tools, libraries and technologies that allow you to build a web application. It is a framework which does not have any database, hence there was a database used in this project called **SQL Alchemy**,it is a library that facilitates the communication between Python programs and databases. Flask is primarily based on python 3, therefore the project was created using python 3. Python is a easy, it is a reliable languages with more productivity than its family members C++ and Java. 
 
