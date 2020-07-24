@@ -6,7 +6,7 @@ This application was built with the help of a web framework called **Flask**, fl
 
 This file has 4 main components that come together to create the application. The main file which the application **app.py** which can be found the repository folder, this file initializes all the objects and methods which are needed to process the requests from the web app. Then comes the note.db file which is the data produced using SQL Alchemy this stores all the data which is processed by the app.py file found in the repository folder. Then are the html files which are used on the web app to create a UI which collects data in the form of a website, data is entered on this web page is sent to app.py and then displayed once processed. These files can be found under **templates** folder. The **static** folder contains the CSS file which produces the flair for these web pages. There is a **class diagram** included in the repository, it is an .svg file.
 
-User Stories
+**User Stories**
 
 1)As a user app helps me keep track of what I eat in a day.
 
