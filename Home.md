@@ -20,6 +20,13 @@ A login page with a user id and password, which will protect data and make it sp
 
 **There are tests that can be run manually on the web app**
 
+**install pip flask to run the app**
+ pip install Flask
+
+if needed
+
+ pip install Flask-SQLAlchemy
+
 
 **Test 1:**
 
