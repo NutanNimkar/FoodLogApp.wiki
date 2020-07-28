@@ -41,7 +41,7 @@ if needed
 
 **Test 1:**
 
-Using the features of the app, the function ** Add Items** can be used to add entries.
+Using the features of the app, the function **Add Items** can be used to add entries.
 
 * -Using the given input boxes enter a Food Item and with its given nutrients.
 
